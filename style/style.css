@@ -1,0 +1,138 @@
+/* Style général du corps */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background-color: black;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    color: white;
+    text-shadow: 2px 2px 5px black;
+}
+.image{
+    background: url('../images/1000_F_352825917_gRr6U1p2TzEt75F4pCAAtN0Vkdy2VYf1.jpg') no-repeat center center fixed;
+    background-size: cover;
+    width: 1920px;
+    height: 1080px;    
+}
+
+/* Style des liens */
+a {
+    display: block;
+    text-decoration: none;
+    margin: 20px;
+    padding: 15px 30px;
+    background: rgba(0,0,0,0.5);
+    border-radius: 10px;
+    transition: 0.3s;
+    text-align: center;
+}
+
+/* Effet au survol */
+a:hover {
+    background: rgba(0,0,0,0.7);
+    transform: scale(1.05);
+}
+
+/* Supprimer les marges des titres */
+h1, h2 {
+    margin: 0;
+}
+
+
+.image0{
+    background: url('../images/fond.jpg') no-repeat center center fixed;
+    background-size: cover;
+    width: 1920px;
+    height: 1080px;    
+}
+
+.image1{
+    background: url('../images/chateau.jpg') no-repeat center center fixed;
+    background-size: cover;
+    width: 1920px;
+    height: 1080px;    
+}
+
+
+.image2{
+    background: url('../images/salle_sombre.jpg') no-repeat center center fixed;
+    background-size: cover;
+    width: 1920px;
+    height: 1080px;    
+}
+
+
+.image3{
+    background: url('../images/escalier_sombre.jpg') no-repeat center center fixed;
+    background-size: cover;
+    width: 1920px;
+    height: 1080px;    
+}
+
+
+.image4{
+    background: url('../images/allé_lumineuse.jpg') no-repeat center center fixed;
+    background-size: cover;
+    width: 1920px;
+    height: 1080px;    
+}
+
+
+.image5{
+    background: url('../images/salle_lumineuse.jpg') no-repeat center center fixed;
+    background-size: cover;
+    width: 1920px;
+    height: 1080px;    
+}
+
+
+.image6{
+    background: url('../images/allé_sombre.jpg') no-repeat center center fixed;
+    background-size: cover;
+    width: 1920px;
+    height: 1080px;    
+}
+
+
+.image7{
+    background: url('../images/chateau.jpg') no-repeat center center fixed;
+    background-size: cover;
+    width: 1920px;
+    height: 1080px;    
+}
+
+
+.image8{
+    background: url('../images/entré.jpg') no-repeat center center fixed;
+    background-size: cover;
+    width: 1920px;
+    height: 1080px;    
+}
+
+.image9{
+    background: url('../images/fond.jpg') no-repeat center center fixed;
+    background-size: cover;
+    width: 1920px;
+    height: 1080px;    
+}
+.titre{
+    padding-left: 300px;
+}
+.sous-titre{
+    padding-left: 300px;
+}
+
+.sous-titre1{
+    padding-left: 300px;
+}
+.jeu{
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    text-align: center;
+    padding-top: 85px;
+}
